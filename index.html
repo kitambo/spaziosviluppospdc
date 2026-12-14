@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spazio Sviluppo San Polo dei Cavalieri · Progetto RI.PAR.TE</title>
+<meta name="description" content="Spazio Sviluppo di San Polo dei Cavalieri: sportelli gratuiti per chi cerca lavoro, chi vuole aprire o far crescere un'attività e per la comunità. Via Marcellina 8 – martedì, mercoledì e venerdì.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Spazio Sviluppo · San Polo dei Cavalieri">
+<meta property="og:description" content="Il tuo prossimo passo. Raccontaci cosa vuoi fare: ti aiutiamo a capire da dove partire.">
+<meta property="og:image" content="https://spaziosviluppospdc.it/locandina.webp">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#5b1a8c;--plum2:#7b2bb3;--mag:#e6007e;--sky:#0a9be3;--blue:#0a9be3;--green:#6cc417;--yellow:#ffc400;--orange:#ff6b00;--red:#e30613;--ink:#1d1630;--muted:#625d75;--line:#ebe8f2;--bg:#fafbff;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1160px,92vw);margin:auto}
+/* NAV */
+.nav{position:fixed;inset:14px 0 auto;z-index:50;display:flex;justify-content:center;pointer-events:none}
+.nav-in{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:7px 7px 7px 16px;border-radius:999px;background:rgba(255,255,255,.62);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 40px rgba(91,26,140,.18),inset 0 1px 0 rgba(255,255,255,.9);width:min(1160px,94vw)}
+.nav-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
+.nav-brand img{height:30px;width:auto}
+.nav-brand small{display:block;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:0}
+.nav-links{display:flex;gap:2px}
+.nav-links a{font-size:14px;font-weight:500;padding:9px 13px;border-radius:999px;color:var(--ink)}
+.nav-links a:hover{background:rgba(91,26,140,.07)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;font-size:15px;border-radius:999px;padding:13px 22px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-op{background:var(--plum);color:#fff;font-size:14px;padding:10px 18px}
+.btn-op:hover{box-shadow:0 8px 24px rgba(91,26,140,.35)}
+.btn svg{width:18px;height:18px;flex:none}
+@media(max-width:900px){.nav-links{display:none}.nav-brand small{display:none}}
+/* HERO */
+.hero{position:relative;min-height:100svh;background:#fff;color:var(--ink);overflow:hidden;display:flex;align-items:center;padding:120px 0 90px;isolation:isolate}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-1;animation:float 16s ease-in-out infinite alternate}
+.b1{width:520px;height:520px;background:var(--mag);top:-140px;right:-120px;opacity:.28}
+.b2{width:440px;height:440px;background:var(--sky);bottom:-180px;left:-140px;animation-duration:20s;opacity:.3}
+.b3{width:320px;height:320px;background:var(--yellow);top:38%;left:36%;opacity:.22;animation-duration:24s}.b4{width:300px;height:300px;background:var(--green);top:6%;left:18%;opacity:.18;animation-duration:22s}
+@keyframes float{to{transform:translate(60px,40px) scale(1.12)}}
+.grain{position:absolute;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(rgba(91,26,140,.12) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;color:var(--plum);background:rgba(255,255,255,.7);border:1px solid var(--line);padding:8px 14px;box-shadow:0 6px 20px rgba(91,26,140,.08);border-radius:999px;backdrop-filter:blur(10px)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:#3ef08a;box-shadow:0 0 0 4px rgba(62,240,138,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(62,240,138,0)}}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--plum);font-size:clamp(64px,10.5vw,148px);line-height:.88;letter-spacing:-.01em;margin:22px 0 22px;text-transform:none}
+h1 .pa{color:var(--sky);position:relative;display:inline-block}
+h1 .pa::after{content:"";position:absolute;left:4%;right:12%;bottom:-.06em;height:.09em;background:var(--mag);border-radius:9px;transform-origin:left;animation:draw 1.2s .5s cubic-bezier(.7,0,.2,1) both}
+@keyframes draw{from{transform:scaleX(0)}}
+h1 .dot{color:var(--mag)}
+.lead{font-size:clamp(18px,2vw,22px);font-weight:600;max-width:560px}
+.lead span{color:var(--sky)}.rainbow{height:6px;width:140px;border-radius:9px;margin-top:22px;background:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--sky),var(--plum2),var(--mag))}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn-main{background:var(--mag);color:#fff;font-size:17px;padding:17px 28px;box-shadow:0 12px 32px rgba(230,0,126,.45)}
+.btn-glass{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(14px);padding:17px 26px;font-size:16px}
+.btn-glass:hover{background:rgba(255,255,255,.18)}
+.btn-light{background:rgba(255,255,255,.75);color:var(--plum);border:1px solid var(--line);backdrop-filter:blur(14px);padding:17px 26px;font-size:16px;box-shadow:0 8px 24px rgba(91,26,140,.1)}
+.hero-art{position:relative}
+.bubble{position:relative;border-radius:46px;overflow:hidden;aspect-ratio:1/0.9;box-shadow:0 40px 80px rgba(91,26,140,.25);border:6px solid #fff;transform:rotate(1.5deg)}
+.bubble img{width:100%;height:100%;object-fit:cover}
+.bubble::after{content:none}
+.tail{position:absolute;left:-46px;top:34%;width:0;height:0;border-top:40px solid transparent;border-bottom:40px solid transparent;border-right:70px solid var(--mag);filter:drop-shadow(0 10px 20px rgba(0,0,0,.2))}
+.chip-float{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.88);color:var(--ink);backdrop-filter:blur(16px);padding:12px 16px;border-radius:18px;font-weight:600;font-size:14px;box-shadow:0 16px 40px rgba(0,0,0,.25);animation:bob 5s ease-in-out infinite}
+.chip-float b{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--plum);color:#fff;font-size:17px}
+.cf1{left:-26px;bottom:42px}.cf2{right:-18px;top:28px;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.5;color:var(--plum)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:460px;margin:10px auto 0}.tail{display:none}.cf1{left:6px}.cf2{right:6px}.scroll{display:none}}
+/* STRIP */
+.strip{background:linear-gradient(100deg,var(--plum),#3a1d8f 55%,var(--sky));color:#fff;padding:30px 0;position:relative}
+.strip p{font-weight:800;font-size:clamp(19px,2.6vw,30px);line-height:1.25}
+.strip p span{color:#bfeaff}
+/* SECTIONS */
+section{padding:96px 0}
+.eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;color:var(--mag)}
+h2{font-size:clamp(32px,4.6vw,54px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:10px 0 16px;color:var(--plum)}
+.sub{color:var(--muted);font-size:18px;max-width:640px}
+/* NEEDS */
+.needs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.need{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.need:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(91,26,140,.12)}
+.need .ic{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;color:#fff;margin-bottom:20px}
+.need .ic svg{width:28px;height:28px}
+.need h3{font-size:22px;font-weight:800;color:var(--plum);line-height:1.2;margin-bottom:8px}
+.need p{color:var(--muted)}
+.need .n{position:absolute;right:20px;top:14px;font-family:Anton;font-size:64px;color:rgba(91,26,140,.06)}
+@media(max-width:900px){.needs{grid-template-columns:1fr}}
+/* AUDIENCE */
+.aud{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aud-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:600;font-size:15px}
+.tag i{width:10px;height:10px;border-radius:50%}
+.free{margin-top:26px;display:flex;gap:14px;align-items:center;padding:18px 20px;border-radius:18px;background:linear-gradient(90deg,rgba(108,196,23,.18),rgba(10,155,227,.08));font-weight:600}.free b{color:#3f8f0a}
+.free b{font-size:26px}
+@media(max-width:900px){.aud-grid{grid-template-columns:1fr;gap:30px}}
+/* SPORTELLI */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.tab{flex:1 1 170px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:18px;padding:14px 16px;font:600 14px Poppins,sans-serif;color:var(--muted);cursor:pointer;transition:all .25s;position:relative;overflow:hidden}
+.tab b{display:block;font-size:13px;letter-spacing:.08em;color:var(--c);margin-bottom:2px}
+.tab::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--c);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.tab:hover{color:var(--ink)}.tab.on{color:var(--ink);box-shadow:0 14px 30px rgba(91,26,140,.12);border-color:transparent}.tab.on::after{transform:none}
+.panels{margin-top:18px}
+.panel{display:none;background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;position:relative;overflow:hidden}
+.panel.on{display:block;animation:fade .45s ease}
+.panel::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:var(--c)}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.p-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:24px}
+.p-head h3{font-size:26px;color:var(--plum);line-height:1.15;font-weight:800}
+.p-head p{color:var(--muted)}
+.experts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.ex{display:flex;gap:14px;padding:18px;border-radius:20px;background:var(--bg);border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.ex:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(91,26,140,.1)}
+.av{flex:none;width:50px;height:50px;border-radius:16px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;background:var(--c);box-shadow:0 8px 18px rgba(0,0,0,.12)}
+.ex h4{font-size:17px;color:var(--ink);line-height:1.25}
+.ex .role{font-size:12.5px;font-weight:700;letter-spacing:.03em;color:var(--c);filter:brightness(.85);margin:2px 0 6px;text-transform:uppercase}
+.ex p{font-size:14.5px;color:var(--muted)}
+.ex .when{border:0;padding-top:8px;margin-top:0}
+.code{display:inline-flex;align-self:flex-start;font-weight:800;font-size:12px;letter-spacing:.08em;padding:6px 10px;border-radius:9px;color:#fff;flex:none}
+.when{font-size:13.5px;font-weight:600;color:var(--plum2);display:flex;gap:8px;align-items:center}
+.when svg{width:16px;height:16px;flex:none}
+@media(max-width:640px){.panel{padding:20px}.p-head{flex-direction:column}.experts{grid-template-columns:1fr}.tab{flex:1 1 45%}}
+/* VISIT */
+.visit{background:linear-gradient(135deg,#3a1268,var(--plum) 45%,#1b4fa8);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.visit h2{color:#fff}.visit .sub{color:rgba(255,255,255,.75)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.glass{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:26px;padding:30px;backdrop-filter:blur(18px)}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0}
+.day{text-align:center;padding:14px 4px;border-radius:14px;background:rgba(255,255,255,.06);color:rgba(255,255,255,.45);font-weight:700;font-size:14px}
+.day.on{background:#fff;color:var(--plum)}
+.day small{display:block;font-weight:500;font-size:11px}
+.slots{display:flex;gap:10px;flex-wrap:wrap}
+.slot{flex:1;min-width:150px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.1);font-weight:600}
+.slot span{display:block;font-family:Anton;font-size:30px;letter-spacing:.02em;color:#ffd34d;font-weight:400}
+.note{margin-top:16px;font-size:14px;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:flex-start}
+.note b{color:#fff}
+.place{display:flex;flex-direction:column;gap:16px}
+.place h3{font-size:24px}
+.map{border-radius:18px;overflow:hidden;flex:1;min-height:220px;border:0;filter:saturate(.9)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.btn-white{background:#fff;color:var(--plum)}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+/* FLYER */
+.flyer-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.flyer{border-radius:20px;overflow:hidden;box-shadow:0 40px 80px rgba(91,26,140,.25);transform:rotate(-2deg);transition:transform .4s;background:#fff}
+.flyer:hover{transform:rotate(0) scale(1.02)}
+@media(max-width:900px){.flyer-grid{grid-template-columns:1fr}.flyer{max-width:440px;margin:auto}}
+/* OPERATORS */
+.ops{background:linear-gradient(180deg,#fff, var(--bg))}
+.ops-card{border-radius:32px;padding:44px;background:#fff;border:1px solid var(--line);box-shadow:0 30px 70px rgba(91,26,140,.08);display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:14px;margin:22px 0 28px}
+.step{display:flex;gap:16px;align-items:flex-start}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-weight:800;background:rgba(230,0,126,.1);color:var(--mag)}
+.step b{display:block;color:var(--plum)}
+.step span{color:var(--muted);font-size:15px}
+.op-box{border-radius:24px;padding:30px;background:linear-gradient(150deg,var(--plum),#2b2f9e 70%,var(--sky));color:#fff;display:flex;flex-direction:column;gap:14px;justify-content:center;position:relative;overflow:hidden;isolation:isolate}
+.op-box .blob{width:260px;height:260px;opacity:.5}
+.op-box h3{font-size:26px;line-height:1.15}
+.op-box p{color:rgba(255,255,255,.8);font-size:15px}
+.btn-big{width:100%;font-size:17px;padding:18px 22px}
+.btn-sky{background:#fff;color:var(--plum)}
+.btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+@media(max-width:900px){.ops-card{grid-template-columns:1fr;padding:26px;gap:28px}}
+/* FOOTER */
+footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 34px}
+.loghi{max-width:820px;margin:0 auto 26px;width:100%}
+.foot{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;font-size:13.5px;color:var(--muted)}
+.foot strong{color:var(--plum)}
+.foot a{text-decoration:underline;text-underline-offset:3px}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+/* mobile dock */
+.dock{display:none}
+@media(max-width:700px){.dock{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:60;gap:8px;padding:8px;border-radius:22px;background:rgba(255,255,255,.75);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);box-shadow:0 12px 40px rgba(91,26,140,.25);border:1px solid rgba(255,255,255,.8)}.dock a{flex:1;padding:13px 8px;font-size:14px}body{padding-bottom:84px}}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-in">
+  <a href="#top" class="nav-brand"><img src="/favicon.png" alt=""><div>Spazio Sviluppo<small>San Polo dei Cavalieri</small></div></a>
+  <div class="nav-links"><a href="#servizi">A cosa serve</a><a href="#sportelli">Sportelli ed esperti</a><a href="#orari">Orari e sede</a><a href="#locandina">Locandina</a></div>
+  <a class="btn btn-op" href="#operatori"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Area operatori</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div><div class="grain"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker"><i></i>Spazio Sviluppo · San Polo dei Cavalieri</span>
+      <h1>Il tuo<br>prossimo<br><span class="pa">passo</span><span class="dot">.</span></h1>
+      <p class="lead">Raccontaci cosa vuoi fare. <span>Ti aiutiamo a capire da dove partire.</span></p><div class="rainbow"></div>
+      <div class="cta">
+        <a class="btn btn-main" href="https://script.google.com/macros/s/AKfycbz8jMwU8IPqWTI56bxTvZoW-0D9k8AGl8xA9g8y_qKdPC3Xn5J8uhA8Hfu1BknQbruuJw/exec" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Prenota un appuntamento</a>
+        <a class="btn btn-light" href="#sportelli">Scopri gli sportelli e gli esperti</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="tail"></div>
+      <div class="bubble"><img src="/hero.webp" alt="Un ragazzo e una donna parlano allo sportello"></div>
+      <div class="chip-float cf1"><b>✓</b>Servizio gratuito</div>
+      <div class="chip-float cf2"><b>⌂</b>Via Marcellina 8</div>
+    </div>
+  </div>
+  <div class="scroll">Scorri ↓</div>
+</header>
+
+<div class="strip"><div class="wrap"><p>È un posto dove chiunque può entrare e trovare qualcuno che lo ascolta e lo aiuta a fare il passo successivo: <span>trovare lavoro, aprire un'attività, sentirsi parte del paese.</span></p></div></div>
+
+<section id="servizi"><div class="wrap">
+  <div class="rv"><div class="eyebrow">A cosa serve</div><h2>Tre domande,<br>un solo posto.</h2><p class="sub">Vieni allo sportello con la tua domanda: insieme troviamo la strada giusta, le persone giuste e le opportunità del territorio.</p></div>
+  <div class="needs">
+    <article class="need rv"><span class="n">01</span><div class="ic" style="background:linear-gradient(135deg,var(--red),var(--orange))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div><h3>Cerchi lavoro?</h3><p>Prepara il CV e i colloqui, scopri le offerte del territorio, tirocini e politiche attive.</p></article>
+    <article class="need rv"><span class="n">02</span><div class="ic" style="background:linear-gradient(135deg,var(--green),#2aa84a)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h16l-1.5-5h-13z"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg></div><h3>Hai un'attività o vuoi aprirne una?</h3><p>Dall'idea al business plan: orientati tra bandi, incentivi e finanziamenti per la tua impresa.</p></article>
+    <article class="need rv"><span class="n">03</span><div class="ic" style="background:linear-gradient(135deg,var(--sky),var(--plum2))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div><h3>Vuoi far crescere San Polo?</h3><p>Porta la tua idea e trova chi può realizzarla con te: cittadini, imprese, associazioni e Comune in rete.</p></article>
+  </div>
+</div></section>
+
+<section class="aud"><div class="wrap aud-grid">
+  <div class="rv"><div class="eyebrow">A chi è rivolto</div><h2>Per tutta<br>la comunità.</h2><p class="sub">Lo Spazio è aperto a cittadini e imprese di San Polo dei Cavalieri e del territorio, con un'attenzione particolare a chi è in una fase di cambiamento o di difficoltà.</p></div>
+  <div class="rv">
+    <div class="tags">
+      <span class="tag"><i style="background:#e30613"></i>Chi cerca lavoro</span>
+      <span class="tag"><i style="background:#ff6b00"></i>Giovani e studenti</span>
+      <span class="tag"><i style="background:#ffc800"></i>Donne che vogliono rientrare nel lavoro</span>
+      <span class="tag"><i style="background:#6cc417"></i>Aspiranti imprenditori</span>
+      <span class="tag"><i style="background:#0a9be3"></i>Imprese, artigiani e agricoltori</span>
+      <span class="tag"><i style="background:#7b2bd1"></i>Associazioni e Pro Loco</span>
+      <span class="tag"><i style="background:#e6007e"></i>Persone in situazioni di fragilità</span>
+      <span class="tag"><i style="background:var(--plum)"></i>Chi vuole imparare il digitale</span>
+    </div>
+    <div class="free"><b>€0</b>Tutti i servizi sono gratuiti, finanziati dal Fondo sociale europeo Plus e dalla Regione Lazio.</div>
+  </div>
+</div></section>
+
+<section id="sportelli"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Gli sportelli e gli esperti</div><h2>Sei sportelli,<br>un'unica squadra.</h2><p class="sub">Professionisti diversi che lavorano insieme: scopri chi trovi a ogni sportello, come può aiutarti e quando c'è.</p></div>
+  <div class="tabs rv" role="tablist"><button class="tab on" style="--c:var(--red)" data-i="0"><b>SB1</b>Ascolto e Accompagnamento al Lavoro</button><button class="tab" style="--c:var(--orange)" data-i="1"><b>SB2</b>Banca Dati Imprese Locali e Artigiani</button><button class="tab" style="--c:var(--yellow)" data-i="2"><b>SB3</b>Orientamento e Imprenditorialità</button><button class="tab" style="--c:var(--green)" data-i="3"><b>SA1</b>Coworking, Accoglienza e Ascolto psicologico</button><button class="tab" style="--c:var(--sky)" data-i="4"><b>SA2</b>Fare Impresa in Montagna</button><button class="tab" style="--c:var(--plum2)" data-i="5"><b>SA3</b>Rete Territoriale e Comunità Locale</button></div>
+  <div class="panels"><div class="panel on" style="--c:var(--red)" data-i="0"><div class="p-head"><span class="code" style="background:var(--red)">SB1</span><div><h3>Ascolto e Accompagnamento al Lavoro</h3><p>Per chi cerca lavoro o vuole ridefinire il proprio percorso professionale.</p></div></div><div class="experts"><article class="ex"><div class="av">LP</div><div><h4>Laura Passacantilli</h4><div class="role">Orientatrice · diritto del lavoro</div><p>Colloqui di orientamento, analisi delle tue competenze, consulenza su contratti e diritti del lavoro, accompagnamento verso lavoro e tirocini.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mar e Mer pomeriggio · Ven mattina</div></div></article><article class="ex"><div class="av">MT</div><div><h4>Micol Tognazzi</h4><div class="role">Orientatrice · diritto del lavoro</div><p>Ti aiuta con CV e candidature, ti dà consulenza sul lavoro e ti mette in contatto con servizi per il lavoro e imprese.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mar pomeriggio · Ven mattina</div></div></article><article class="ex"><div class="av">SS</div><div><h4>Sara Spoletini</h4><div class="role">Facilitatrice territoriale</div><p>Ti accoglie, ascolta di cosa hai bisogno e ti indirizza allo specialista giusto.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer mattina · Ven pomeriggio</div></div></article></div></div><div class="panel" style="--c:var(--orange)" data-i="1"><div class="p-head"><span class="code" style="background:var(--orange)">SB2</span><div><h3>Banca Dati Imprese Locali e Artigiani</h3><p>La mappa delle imprese di San Polo, per far incontrare chi cerca e chi offre lavoro.</p></div></div><div class="experts"><article class="ex"><div class="av">TA</div><div><h4>Tiziano Alessandrini</h4><div class="role">Imprenditorialità · finanza agevolata</div><p>Raccoglie i fabbisogni delle imprese e degli artigiani e li fa incontrare con le persone in cerca di lavoro.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mar pomeriggio</div></div></article><article class="ex"><div class="av">SS</div><div><h4>Sara Spoletini</h4><div class="role">Facilitatrice territoriale</div><p>Contatta e coinvolge le imprese del paese e tiene aggiornata la banca dati.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer mattina · Ven pomeriggio</div></div></article></div></div><div class="panel" style="--c:var(--yellow)" data-i="2"><div class="p-head"><span class="code" style="background:var(--yellow)">SB3</span><div><h3>Orientamento e Imprenditorialità</h3><p>Consulenze individuali con esperti tematici per lavoro, autoimpiego e impresa.</p></div></div><div class="experts"><article class="ex"><div class="av">LM</div><div><h4>Lorenzo Manfreda</h4><div class="role">Esperto Informatica & IA</div><p>Competenze digitali, servizi online (SPID, PEC, portali), uso consapevole dell'intelligenza artificiale e sicurezza informatica.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer mattina</div></div></article><article class="ex"><div class="av">RO</div><div><h4>Rosaria Olevano</h4><div class="role">Esperta Agricoltura</div><p>Opportunità nel settore agricolo, filiere corte, innovazione, ricambio generazionale e bandi per l'agricoltura.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio</div></div></article><article class="ex"><div class="av">LT</div><div><h4>Luna Trusiani</h4><div class="role">Esperta Turismo</div><p>Valorizzazione turistica, itinerari ed esperienze, professioni del turismo e promozione del territorio.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer mattina</div></div></article><article class="ex"><div class="av">TA</div><div><h4>Tiziano Alessandrini</h4><div class="role">Imprenditorialità · finanza agevolata</div><p>Dalla tua idea d'impresa al modello di business e al business plan, con gli incentivi per l'autoimpiego.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ven mattina</div></div></article><article class="ex"><div class="av">FM</div><div><h4>Federica Massimi</h4><div class="role">Tutor strumenti digitali e comunicazione visiva</div><p>Ti aiuta a usare strumenti digitali e grafici per presentarti e cercare lavoro.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio · Ven</div></div></article><article class="ex"><div class="av">MC</div><div><h4>Mauro Lo Castro</h4><div class="role">Facilitatore territoriale</div><p>Ti accoglie, raccoglie bisogni e idee e ti mette in contatto con gli altri esperti.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio</div></div></article></div></div><div class="panel" style="--c:var(--green)" data-i="3"><div class="p-head"><span class="code" style="background:var(--green)">SA1</span><div><h3>Coworking, Accoglienza e Ascolto psicologico</h3><p>Uno spazio di lavoro condiviso e un presidio di accoglienza per tutta la comunità.</p></div></div><div class="experts"><article class="ex"><div class="av">JB</div><div><h4>Jessica De Bonis · Lorenzo Felici</h4><div class="role">Accoglienza e segreteria</div><p>Informazioni, prenotazioni degli appuntamenti e delle postazioni di coworking.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mar, Mer e Ven mattina</div></div></article><article class="ex"><div class="av">MI</div><div><h4>Melania Iodice</h4><div class="role">Psicologa</div><p>Primo ascolto e supporto psicologico nei momenti di difficoltà personale, sociale o lavorativa.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mar e Ven pomeriggio</div></div></article><article class="ex"><div class="av">IN</div><div><h4>Ilaria Natoli</h4><div class="role">Psicologa</div><p>Ascolto e sostegno nei percorsi di autonomia e di reinserimento, insieme agli orientatori.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio</div></div></article></div></div><div class="panel" style="--c:var(--sky)" data-i="4"><div class="p-head"><span class="code" style="background:var(--sky)">SA2</span><div><h3>Fare Impresa in Montagna</h3><p>Dall'idea a un progetto valutabile, valorizzando le risorse del nostro territorio montano.</p></div></div><div class="experts"><article class="ex"><div class="av">AG</div><div><h4>Alberto Grelli</h4><div class="role">Creazione d'impresa · finanza agevolata</div><p>Verifica dei requisiti, scelta delle agevolazioni, business plan e domande di finanziamento.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mar pomeriggio · Ven mattina</div></div></article><article class="ex"><div class="av">RO</div><div><h4>Rosaria Olevano</h4><div class="role">Esperta Agricoltura</div><p>Imprese agricole, agriturismo, filiere locali e bandi per lo sviluppo rurale.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio</div></div></article><article class="ex"><div class="av">RM</div><div><h4>Rachele Marinelli</h4><div class="role">Esperta Turismo</div><p>Iniziative turistiche e ricettive, esperienze da proporre ai visitatori, marketing del territorio.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio</div></div></article></div></div><div class="panel" style="--c:var(--plum2)" data-i="5"><div class="p-head"><span class="code" style="background:var(--plum2)">SA3</span><div><h3>Rete Territoriale e Comunità Locale</h3><p>Tavoli di lavoro, incontri ed eventi per costruire progetti insieme a Comune, imprese e associazioni.</p></div></div><div class="experts"><article class="ex"><div class="av">MC</div><div><h4>Mauro Lo Castro</h4><div class="role">Facilitatore territoriale</div><p>Organizza tavoli di lavoro, incontri di rete ed eventi partecipativi con associazioni e cittadini.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer pomeriggio</div></div></article><article class="ex"><div class="av">SS</div><div><h4>Sara Spoletini</h4><div class="role">Facilitatrice territoriale</div><p>Raccoglie proposte e segnalazioni della comunità e aiuta a costruire collaborazioni.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer mattina · Ven pomeriggio</div></div></article><article class="ex"><div class="av">TZ</div><div><h4>Teresa Zampino</h4><div class="role">Comunicazione sociale</div><p>Promuove eventi e iniziative di rete e racconta i risultati del progetto.</p><div class="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mer mattina · Ven pomeriggio</div></div></article></div></div></div>
+  <p class="sub" style="margin-top:22px;font-size:15px">Non sai a chi rivolgerti? Nessun problema: passa allo sportello o prenota, ti indirizziamo noi.</p>
+</div></section>
+
+<section class="visit" id="orari">
+  <div class="blob b1" style="opacity:.3"></div><div class="blob b2" style="opacity:.35"></div>
+  <div class="wrap">
+    <div class="rv"><div class="eyebrow" style="color:#ffd34d">Orari e sede</div><h2>Ti aspettiamo<br>allo sportello.</h2><p class="sub">Puoi passare negli orari di apertura oppure prenotare un appuntamento con lo sportello che ti serve.</p></div>
+    <div class="visit-grid">
+      <div class="glass rv">
+        <h3 style="font-size:22px">Giorni di apertura</h3>
+        <div class="days"><div class="day">Lun</div><div class="day on">Mar<small>aperto</small></div><div class="day on">Mer<small>aperto</small></div><div class="day">Gio</div><div class="day on">Ven<small>aperto</small></div></div>
+        <div class="slots"><div class="slot">Mattina<span>9:00 – 13:00</span></div><div class="slot">Pomeriggio<span>14:00 – 18:00</span></div></div>
+        <p class="note">❄︎ <span><b>Chiusura per le feste:</b> dal 21 dicembre 2026 al 6 gennaio 2027.</span></p>
+        <div class="row" style="margin-top:22px"><a class="btn btn-main" href="https://script.google.com/macros/s/AKfycbz8jMwU8IPqWTI56bxTvZoW-0D9k8AGl8xA9g8y_qKdPC3Xn5J8uhA8Hfu1BknQbruuJw/exec" target="_blank" rel="noopener">Prenota un appuntamento</a></div>
+      </div>
+      <div class="glass place rv">
+        <h3>Via Marcellina, 8<br><span style="font-weight:500;font-size:17px;opacity:.8">00010 San Polo dei Cavalieri (RM)</span></h3>
+        <iframe class="map" loading="lazy" title="Mappa Spazio Sviluppo" src="https://www.google.com/maps?q=Via+Marcellina+8,+San+Polo+dei+Cavalieri+RM&output=embed"></iframe>
+        <div class="row">
+          <a class="btn btn-white" href="https://www.google.com/maps/dir/?api=1&destination=Via+Marcellina+8+San+Polo+dei+Cavalieri+RM" target="_blank" rel="noopener">Indicazioni stradali</a>
+          <a class="btn btn-glass" style="padding:13px 20px;font-size:15px" href="mailto:spaziosviluppospdc@gmail.com">spaziosviluppospdc@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="locandina"><div class="wrap flyer-grid">
+  <div class="flyer rv"><img src="/locandina.webp" alt="Locandina Spazio Sviluppo San Polo dei Cavalieri" loading="lazy" width="760" height="1074"></div>
+  <div class="rv">
+    <div class="eyebrow">La locandina</div><h2>Parliamone<br>allo sportello.</h2>
+    <p class="sub">Scaricala, stampala, condividila con chi potrebbe averne bisogno: un passaparola può cambiare il prossimo passo di qualcuno.</p>
+    <div class="row" style="margin-top:28px">
+      <a class="btn btn-main" href="/locandina-spazio-sviluppo.jpg" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Scarica la locandina</a>
+      <a class="btn" style="background:#25d366;color:#fff" href="https://wa.me/?text=Spazio%20Sviluppo%20San%20Polo%20dei%20Cavalieri%20%E2%80%93%20sportelli%20gratuiti%20per%20lavoro%2C%20impresa%20e%20comunit%C3%A0%3A%20https%3A%2F%2Fspaziosviluppospdc.it" target="_blank" rel="noopener">Condividi su WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="ops" id="operatori"><div class="wrap">
+  <div class="ops-card rv">
+    <div>
+      <div class="eyebrow">Area riservata</div><h2>Accesso<br>operatori.</h2>
+      <p class="sub" style="font-size:16px">Gli operatori dello Spazio Sviluppo usano l'app per appuntamenti, schede, imprese, opportunità e posta del progetto.</p>
+      <div class="steps">
+        <div class="step"><div><b>Primo accesso: tocca il tuo nome</b><span>Apri l'app e scegli il tuo nome dall'elenco degli operatori.</span></div></div>
+        <div class="step"><div><b>Inserisci email e codice di accesso</b><span>Usa l'email comunicata al progetto e il codice che ti è stato dato.</span></div></div>
+        <div class="step"><div><b>Imposta la tua password</b><span>Ti arriva un'email da spaziosviluppospdc@gmail.com con il link per creare la password. Dalla volta dopo entri con email e password.</span></div></div>
+      </div>
+    </div>
+    <div class="op-box">
+      <div class="blob b1" style="top:-90px;right:-90px"></div><div class="blob b3" style="top:auto;bottom:-120px;left:-60px;opacity:.4"></div>
+      <h3>Sei un operatore?</h3>
+      <p>È la prima volta? Segui i tre passaggi a sinistra: tocca il tuo nome e registrati. Hai già la password? Entra direttamente.</p>
+      <a class="btn btn-big btn-sky" href="https://script.google.com/macros/s/AKfycbwWrA0iQJAk99p4A2k1g9OHwjV8OV9bIfwslRclGXywMPMt2AlgLmmC8uQsBRmmZcUA/exec" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg>Entra nell'app operatori</a>
+      <a class="btn btn-big btn-outline" href="https://script.google.com/macros/s/AKfycbwWrA0iQJAk99p4A2k1g9OHwjV8OV9bIfwslRclGXywMPMt2AlgLmmC8uQsBRmmZcUA/exec" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>Primo accesso · Registrati</a>
+      <p style="font-size:13px;opacity:.7">Problemi di accesso? Scrivi a spaziosviluppospdc@gmail.com</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <img class="loghi" src="/loghi.webp" alt="Comune di San Polo dei Cavalieri, Coesione Italia 21-27 Lazio, Cofinanziato dall'Unione europea, Repubblica Italiana, Regione Lazio">
+  <div class="foot">
+    <div style="display:flex;gap:16px;align-items:center"><img src="/logo.webp" alt="RI.PAR.TE – RInascere con PARtecipazione e TErritorio" style="height:64px;width:auto"><div><strong>Progetto RI.PAR.TE</strong> – RInascere con PARtecipazione e TErritorio<br>Avviso «Spazio Sviluppo» · PR FSE+ Lazio 2021-2027 · CUP G41B26000150002</div></div>
+    <div>Spazio Sviluppo · Via Marcellina 8, San Polo dei Cavalieri (RM)<br><a href="mailto:spaziosviluppospdc@gmail.com">spaziosviluppospdc@gmail.com</a> · <a href="#operatori">Area operatori</a></div>
+  </div>
+</div></footer>
+
+<div class="dock"><a class="btn btn-main" style="box-shadow:none" href="https://script.google.com/macros/s/AKfycbz8jMwU8IPqWTI56bxTvZoW-0D9k8AGl8xA9g8y_qKdPC3Xn5J8uhA8Hfu1BknQbruuJw/exec" target="_blank" rel="noopener">Prenota</a><a class="btn btn-op" style="padding:13px 8px" href="#operatori">Operatori</a></div>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{const i=t.dataset.i;document.querySelectorAll('.tab,.panel').forEach(e=>e.classList.toggle('on',e.dataset.i===i))});
+</script>
+</body>
+</html>
