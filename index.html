@@ -45,7 +45,7 @@ img{max-width:100%;height:auto;display:block}
 .b3{width:320px;height:320px;background:var(--yellow);top:38%;left:36%;opacity:.22;animation-duration:24s}.b4{width:300px;height:300px;background:var(--green);top:6%;left:18%;opacity:.18;animation-duration:22s}
 @keyframes float{to{transform:translate(60px,40px) scale(1.12)}}
 .grain{position:absolute;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(rgba(91,26,140,.12) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}.loghi-top{grid-column:1/-1;width:100%;max-width:640px;justify-self:center;background:rgba(255,255,255,.85);border-radius:16px;padding:8px 14px;margin-bottom:-10px;box-shadow:0 6px 24px rgba(91,26,140,.08)}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;color:var(--plum);background:rgba(255,255,255,.7);border:1px solid var(--line);padding:8px 14px;box-shadow:0 6px 20px rgba(91,26,140,.08);border-radius:999px;backdrop-filter:blur(10px)}
 .kicker i{width:8px;height:8px;border-radius:50%;background:#3ef08a;box-shadow:0 0 0 4px rgba(62,240,138,.2);animation:pulse 2s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 9px rgba(62,240,138,0)}}
@@ -186,13 +186,13 @@ footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 34px}
 
 <nav class="nav"><div class="nav-in">
   <a href="#top" class="nav-brand"><img src="/favicon.png" alt=""><div>Spazio Sviluppo<small>San Polo dei Cavalieri</small></div></a>
-  <div class="nav-links"><a href="#servizi">A cosa serve</a><a href="#sportelli">Sportelli ed esperti</a><a href="#orari">Orari e sede</a><a href="#locandina">Locandina</a></div>
+  <div class="nav-links"><a href="/progetto.html">Il progetto</a><a href="#servizi">A cosa serve</a><a href="#sportelli">Sportelli ed esperti</a><a href="#orari">Orari e sede</a><a href="#locandina">Locandina</a></div>
   <a class="btn btn-op" href="#operatori"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Area operatori</a>
 </div></nav>
 
 <header class="hero" id="top">
   <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div><div class="grain"></div>
-  <div class="wrap hero-grid">
+  <div class="wrap hero-grid"><img class="loghi-top" src="/loghi.webp" alt="Comune di San Polo dei Cavalieri, Coesione Italia 21-27 Lazio, Cofinanziato dall'Unione europea, Repubblica Italiana, Regione Lazio">
     <div>
       <span class="kicker"><i></i>Spazio Sviluppo · San Polo dei Cavalieri</span>
       <h1>Il tuo<br>prossimo<br><span class="pa">passo</span><span class="dot">.</span></h1>
@@ -309,7 +309,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 34px}
   <img class="loghi" src="/loghi.webp" alt="Comune di San Polo dei Cavalieri, Coesione Italia 21-27 Lazio, Cofinanziato dall'Unione europea, Repubblica Italiana, Regione Lazio">
   <div class="foot">
     <div style="display:flex;gap:16px;align-items:center"><img src="/logo.webp" alt="RI.PAR.TE – RInascere con PARtecipazione e TErritorio" style="height:64px;width:auto"><div><strong>Progetto RI.PAR.TE</strong> – RInascere con PARtecipazione e TErritorio<br>Avviso «Spazio Sviluppo» · PR FSE+ Lazio 2021-2027 · CUP G41B26000150002</div></div>
-    <div>Spazio Sviluppo · Via Marcellina 8, San Polo dei Cavalieri (RM)<br><a href="mailto:spaziosviluppospdc@gmail.com">spaziosviluppospdc@gmail.com</a> · <a href="#operatori">Area operatori</a><br><a href="/privacy.html">Privacy</a> · <a href="/cookie.html">Cookie</a> · <a href="/note-legali.html">Note legali</a></div>
+    <div>Spazio Sviluppo · Via Marcellina 8, San Polo dei Cavalieri (RM)<br><a href="mailto:spaziosviluppospdc@gmail.com">spaziosviluppospdc@gmail.com</a> · <a href="#operatori">Area operatori</a><br><a href="/progetto.html">Il progetto</a> · <a href="/privacy.html">Privacy</a> · <a href="/cookie.html">Cookie</a> · <a href="/accessibilita.html">Accessibilità</a> · <a href="/note-legali.html">Note legali</a></div>
   </div>
 </div></footer>
 
